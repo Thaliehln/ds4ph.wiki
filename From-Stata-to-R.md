@@ -29,6 +29,8 @@ After completing this lesson, students will be able to:
 
 ## Additional Resources
 
+## Stata and APIs using curl
+
 ## Reports with Stata
 
 ### Using putpdf
