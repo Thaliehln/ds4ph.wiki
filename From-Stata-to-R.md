@@ -31,6 +31,7 @@ After completing this lesson, students will be able to:
 
 ## Reports with Stata
 
-```{stata}
+Install MARKSTAT which is a Stata module that supports literate data analysis using Stata and Markdown.
+```
 ssc install markstat
 ```
