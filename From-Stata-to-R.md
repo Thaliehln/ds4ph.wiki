@@ -28,3 +28,9 @@ After completing this lesson, students will be able to:
 ## Notes for the Instructor
 
 ## Additional Resources
+
+## Reports with Stata
+
+```
+install markstat
+```
