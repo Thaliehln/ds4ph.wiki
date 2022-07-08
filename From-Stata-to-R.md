@@ -31,6 +31,6 @@ After completing this lesson, students will be able to:
 
 ## Reports with Stata
 
-```
-install markstat
+```{stata}
+ssc install markstat
 ```
