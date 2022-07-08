@@ -31,19 +31,29 @@ After completing this lesson, students will be able to:
 
 ## Reports with Stata
 
-### To get started
+### Using putpdf
+
+Stata 15 has a putpdf command that can automate the production of PDF files using low-level instructions.
+
+### Using Markstat
+
+#### To get started
+https://data.princeton.edu/stata/markdown/gettingStarted
 
 1. Install MARKSTAT which is a Stata module that supports literate data analysis using Stata and Markdown.
-The markstat command is available from the Statistical Software Components (SSC) archive. To install from net-aware Stata type
+The markstat command is available from the Statistical Software Components (SSC) archive. 
 ```
 ssc install markstat
 ```
-If you have installed an earlier version type to update
+To update if you have installed an earlier version type to update
 ```
 ssc install markstat, replace
 ```
-If you installed an experimental version from this website please type ado uninstall markstat first.)
-
+If you installed an experimental version from this website
+```
+ado uninstall markstat
+ssc install markstat
+```
 2. You also need the whereis command, which is also available from the SSC archive, type
 ```
 ssc install whereis
