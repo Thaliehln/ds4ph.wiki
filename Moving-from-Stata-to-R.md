@@ -2,7 +2,7 @@
 
 ## Objectives
 
-After completing this lesson, students will be able to:
+After completing this course, students will be able to:
 
 * generate automated reports within the Stata environment
 * generate automated reports within the RStudio environment
