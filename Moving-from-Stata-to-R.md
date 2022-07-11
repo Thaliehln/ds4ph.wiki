@@ -4,7 +4,9 @@
 
 After completing this lesson, students will be able to:
 
-* ...
+* generate automated reports within the Stata environment
+* generate automated reports within the RStudio environment
+* mix Stata and R as per need
 
 ## Target Audience
 
