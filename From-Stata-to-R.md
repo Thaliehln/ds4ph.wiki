@@ -35,7 +35,9 @@ After completing this lesson, students will be able to:
 
 ### Using putpdf
 
-Stata 15 has a putpdf command that can automate the production of PDF files using low-level instructions.
+Stata 15 has a `putpdf` command that can automate the production of PDF files using low-level instructions.
+The advantage of this approach is that it does not require additional installations and is pretty straightforward to use by STATA users.
+The disadvantage of this approach (compared to Markstat) is that the code is written in such a way that the structure of the output PDF document is not immediately recognizable.
 
 ### Using Markstat
 
