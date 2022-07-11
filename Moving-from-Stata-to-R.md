@@ -42,7 +42,9 @@ The disadvantage of this approach (compared to Markstat) is that the code is wri
 ### Using Markstat
 
 #### To get started
-Additional tools need to be installed (Pandoc, R and LaTeX) + Stata module `markstat`
+Additional tools need to be installed (`Pandoc`, `R` and `LaTeX`) + Stata module `markstat`.
+Note that the installation of LaTeX may be a bit more technical.
+
 [https://data.princeton.edu/stata/markdown/gettingStarted]()
 
 1. Install `markstat` which is a Stata module that supports literate data analysis using Stata and Markdown.
