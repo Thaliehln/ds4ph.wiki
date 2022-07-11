@@ -42,21 +42,17 @@ The disadvantage of this approach (compared to Markstat) is that the code is wri
 ### Using Markstat
 
 #### To get started
-https://data.princeton.edu/stata/markdown/gettingStarted
+Additional tools need to be installed (Pandoc, R and LaTeX) + Stata module `markstat`
+[https://data.princeton.edu/stata/markdown/gettingStarted]()
 
-1. Install MARKSTAT which is a Stata module that supports literate data analysis using Stata and Markdown.
+1. Install `markstat` which is a Stata module that supports literate data analysis using Stata and Markdown.
 The markstat command is available from the Statistical Software Components (SSC) archive. 
 ```
 ssc install markstat
 ```
-To update if you have installed an earlier version type to update
+If you have installed an earlier version of markstat, you need to add the keyword `replace`
 ```
 ssc install markstat, replace
-```
-If you installed an experimental version from this website
-```
-ado uninstall markstat
-ssc install markstat
 ```
 2. You also need the whereis command, which is also available from the SSC archive, type
 ```
