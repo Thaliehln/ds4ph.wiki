@@ -27,11 +27,11 @@ To be completed
 
 * [x] Stata
 
-## Additional Resources
-
 ## Stata and APIs using curl
 
 ## Reports with Stata
+
+Tested using Stata 16
 
 ### Using putpdf
 
@@ -63,4 +63,4 @@ ssc install markstat
 ssc install whereis
 ```
 
-Both commands come with help files.
+## Additional Resources
