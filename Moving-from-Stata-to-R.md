@@ -45,6 +45,12 @@ The disadvantage of this approach (compared to Markstat) is that the code is wri
 
 ### Using stmd
 
+Install `stmd`. The stmd command is available from the Statistical Software Components (SSC) archive. 
+
+```
+ssc install stmd
+```
+
 ### Using Markstat
 
 #### To get started
