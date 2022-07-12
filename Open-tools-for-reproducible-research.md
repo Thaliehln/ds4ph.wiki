@@ -1,1 +1,5 @@
-How to use Git/GitHub
+# Versioning
+
+## How to use Git/GitHub
+
+# Environments
