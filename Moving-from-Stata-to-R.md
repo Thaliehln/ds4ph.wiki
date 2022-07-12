@@ -1,9 +1,13 @@
 ## Description
 
+There is no tool that can fit all. Both Stata and R have their pros and cons, but any individual  will benefit from having both tools in their toolbox.
+There are also bridges between the two systems that can be used to make the best of both worlds.
+
 ## Objectives
 
 After completing this course, students will be able to:
 
+* why use R when already knowing Stata?
 * generate automated reports within the Stata environment
 * generate automated reports within the RStudio environment
 * mix Stata and R as per need
@@ -29,7 +33,7 @@ To be completed
 
 ## Stata and APIs using curl
 
-## Reports with Stata
+## Dynamic reports using Stata
 
 Tested using Stata 16
 
@@ -38,6 +42,8 @@ Tested using Stata 16
 Stata 15 has a `putpdf` command that can automate the production of PDF files using low-level instructions.
 The advantage of this approach is that it does not require additional installations and is pretty straightforward to use by Stata users.
 The disadvantage of this approach (compared to Markstat) is that the code is written in such a way that the structure of the output PDF document is not immediately recognizable.
+
+### Using stmd
 
 ### Using Markstat
 
