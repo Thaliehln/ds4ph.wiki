@@ -73,4 +73,18 @@ ssc install markstat, replace
 ssc install whereis
 ```
 
+## Dynamic reports within the R environment 
+
+### Using RStata
+
+This is the approach that we found the best to use Stata with R.
+
+### Using Statamarkdown
+
+#### Limitations
+
+Each code chunk is executed as a separate Stata session. This means variables cannot be reused from one chunk to another.
+There is normally a way to do so by setting collectcode to TRUE, but it seems there may be performance issues associated to its use and also the collectcode parameter seems to not work in some cases.
+https://github.com/Hemken/Statamarkdown/issues/17
+
 ## Additional Resources
